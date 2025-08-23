@@ -1,0 +1,453 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    padding: 0%;
+    margin: 0%;
+    font-family: "Raleway";
+    background-color: rgb(255, 227, 227);
+}
+
+.front {
+    background-image: url(banner2.png);
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    top: 0%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 13px;
+    padding-right: 100px;
+}
+
+.links {
+    display: flex;
+    gap: 25px;
+}
+.bookroom {
+    text-decoration: none;
+    color: white;
+}
+.links li {
+    list-style-type: none;
+}
+
+.links li a {
+    text-decoration: none;
+    color: white;
+}
+
+.links li :hover {
+    color: black;
+}
+
+.bookroom {
+    border: 1px solid rgb(20, 181, 245);
+    background-color: rgb(20, 181, 245);
+    padding: 10px;
+}
+
+.bookroom:hover {
+    color: rgb(20, 181, 245);
+    background-color: white;
+    padding: 10px;
+}
+
+.text {
+    margin-top: 200px;
+}
+
+.text h1 {
+    font-size: 85px;
+    color: white;
+}
+
+.text p {
+    font-size: 29px;
+    color: white;
+}
+
+.nd {
+    display: flex;
+    margin-top: 140px;
+    margin-bottom: 140px;
+}
+
+.text1 {
+    width: 26%;
+    height: 43vh;
+    margin-left: 240px;
+}
+
+.text1 h6 {
+    color: rgb(20, 181, 245);
+}
+
+.text1 p {
+    color: gray;
+}
+
+.learnmore {
+    text-decoration: none;
+    color: rgb(143, 175, 185);
+}
+
+.img1 {
+    margin-left: 100px;
+}
+
+.img2 {
+    margin-left: 20px;
+    margin-top: 70px;
+}
+
+.rd {
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+    margin-bottom: 5%;
+}
+
+.card1 {
+    width: 20%;
+    height: 20%;
+    line-height: 40px;
+}
+
+.card1 li {
+    color: gray;
+}
+
+button {
+    text-decoration: none;
+    color: rgb(20, 181, 245);
+    padding: 10px;
+    height: 5vh;
+    width: 100%;
+    border: 1px solid rgb(20, 181, 245);
+    background-color: transparent;
+}
+
+button:hover {
+    color: white;
+    background-color: rgb(20, 181, 245);
+    width: 100%;
+}
+
+.fourth {
+    background-image: url(Br2.png);
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+}
+
+.text2 {
+    width: 23%;
+    padding-top: 320px;
+    padding-left: 600px;
+}
+
+.text2 p {
+    color: white;
+    font-size: 22px;
+}
+
+.text2 h1 {
+    color: white;
+}
+
+.FeaturedRooms {
+    margin-top: 200px;
+    margin-left: 600px;
+    margin-bottom: 150px;
+    width: 30%;
+}
+
+.FeaturedRooms p {
+    display: flex;
+    justify-content: center;
+    color: rgb(20, 181, 245);
+}
+
+.FeaturedRooms h1 {
+    display: flex;
+    justify-content: center;
+    font-size: 38px;
+}
+
+.secondlastimg {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.image1 {
+    background-image: url(11.png);
+    background-position: left;
+    width: 50%;
+    height: 60vh;
+    background-size: cover;
+    border-radius: 2rem;
+}
+
+.image1 h1 {
+    display: flex;
+    justify-content: center;
+    color: rgb(59, 58, 58);
+    background-color: whitesmoke;
+    width: 32%;
+    margin-left: 35%;
+    border-radius: 2rem;
+    padding: 6px;
+}
+
+.image1 p {
+    display: flex;
+    justify-content: center;
+    color: rgb(59, 58, 58);
+    font-size: 22px;
+    background-color: whitesmoke;
+    width: 24%;
+    margin-left: 39%;
+    border-radius: 2rem;
+    padding: 6px;
+}
+
+.image2 {
+    background-image: url(33.png);
+    background-position: left;
+    width: 50%;
+    height: 60vh;
+    background-size: cover;
+    border-radius: 2rem;
+
+}
+
+.image2 h1 {
+    display: flex;
+    justify-content: center;
+    color: rgb(59, 58, 58);
+    background-color: whitesmoke;
+    width: 32%;
+    margin-left: 35%;
+    border-radius: 2rem;
+    padding: 6px;
+
+}
+
+.image2 p {
+    display: flex;
+    justify-content: center;
+    color: rgb(59, 58, 58);
+    font-size: 22px;
+    background-color: whitesmoke;
+    width: 23%;
+    margin-left: 39%;
+    border-radius: 2rem;
+    padding: 6px;
+
+
+}
+
+.lastimg {
+    display: flex;
+    margin-bottom: 200px;
+    gap: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.image3 {
+    background-image: url(22.png);
+    background-position: right;
+    width: 50%;
+    height: 60vh;
+    background-size: cover;
+    border-radius: 2rem;
+}
+
+.image3 p {
+    display: flex;
+    justify-content: center;
+    color: rgb(59, 58, 58);
+    font-size: 22px;
+    background-color: whitesmoke;
+    width: 23%;
+    margin-left: 41%;
+    border-radius: 2rem;
+    padding: 6px;
+
+}
+
+.image3 h1 {
+    display: flex;
+    justify-content: center;
+    color: rgb(59, 58, 58);
+    background-color: whitesmoke;
+    width: 35%;
+    margin-left: 35%;
+    border-radius: 2rem;
+    padding: 6px;
+}
+
+.image4 {
+    background-image: url(4\ \(1\).png);
+    background-position: right;
+    width: 50%;
+    height: 60vh;
+    background-size: cover;
+    border-radius: 2rem;
+}
+
+.image4 h1 {
+    display: flex;
+    justify-content: center;
+    color: rgb(59, 58, 58);
+    background-color: whitesmoke;
+    width: 30%;
+    margin-left: 35%;
+    border-radius: 2rem;
+    padding: 6px;
+
+}
+
+.image4 p {
+    display: flex;
+    justify-content: center;
+    color: rgb(59, 58, 58);
+    font-size: 22px;
+    background-color: whitesmoke;
+    width: 23%;
+    margin-left: 38%;
+    border-radius: 2rem;
+    padding: 6px;
+
+}
+
+.booknow {
+    margin-left: 33px;
+    text-decoration: none;
+    color: white;
+    margin-top: 248px;
+    border: 2px solid rgb(20, 181, 245);
+    width: 12%;
+    background-color:rgb(20, 181, 245) ;
+    padding: 10px;
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: center;
+}
+.df{
+    cursor: pointer;
+}
+
+.booknow:hover {
+    background-color:white;
+    color:rgb(20, 181, 245);
+}
+
+.contact {
+    display: flex;
+    width: 40%;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 100px;
+    margin-left: 500px;
+    gap: 30px;
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.number {
+    text-decoration: none;
+    width: 30%;
+    background-color: rgb(20, 181, 245);
+    color: white;
+    border-radius: 1rem;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.number:hover {
+    width: 30%;
+    background-color: white;
+    color: rgb(20, 181, 245);
+}
+
+.last {
+    width: 100%;
+    height: 55vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.last p {
+    color: gray;
+}
+
+.addres {
+    width: 12%;
+    height: 30vh;
+}
+
+.addres Address {
+    color: gray;
+}
+
+.addres a {
+    line-height: 150px;
+    text-decoration: underline;
+    color: gray;
+}
+
+.addres a:hover {
+    color: rgb(20, 181, 245);
+}
+
+.reservation {
+    width: 14%;
+    height: 30vh;
+}
+
+.nav {
+    width: 14%;
+    height: 30vh;
+}
+
+.nav li {
+    list-style: none;
+}
+
+.nav li a {
+    text-decoration: none;
+    color: grey;
+}
+
+.nav li a:hover {
+    color: rgb(20, 181, 245);
+}
+
+.subscribe {
+    width: 19%;
+    height: 30vh;
+}
+
+input {
+    width: 90%;
+    border-radius: 1rem;
+    height: 4vh;
+    border: 1px solid white;
+}
+
+input:focus {
+    border: 2px solid rgb(20, 181, 245);
+    outline: none;
+}
